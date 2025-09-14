@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "675970693612",
+    "firebase_url": "https://fir-dbrealtime-142f4-default-rtdb.firebaseio.com",
+    "project_id": "fir-dbrealtime-142f4",
+    "storage_bucket": "fir-dbrealtime-142f4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:675970693612:android:f4857e736f73ca1e8c68c9",
+        "android_client_info": {
+          "package_name": "com.example.guia08app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyALYlorQOmZgtgEEc_MZiYmBx6r6nqaLPw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
